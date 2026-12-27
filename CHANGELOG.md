@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/EschatiaLabs/Deixis/compare/v0.1.1...v0.1.2) (2026-12-27)
+
+
+### Bug Fixes
+
+* **demo:** localize the loaded frame name ([#123](https://github.com/EschatiaLabs/Deixis/issues/123)) ([7624953](https://github.com/EschatiaLabs/Deixis/commit/762495342ae9abf9814d0dce6528668d15deb1f4))
+
 ## [0.1.1](https://github.com/EschatiaLabs/Deixis/compare/v0.1.0...v0.1.1) (2026-12-26)
 
 
